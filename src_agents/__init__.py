@@ -1,0 +1,6 @@
+from src_agents.requirements_analyst import requirements_analyst
+from src_agents.uml_designer import uml_designer
+from src_agents.autosar_developer import autosar_developer
+from src_agents.test_designer import test_designer
+from src_agents.test_case_specifier import test_case_specifier
+from src_agents.test_script_engineer import test_script_engineer

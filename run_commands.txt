@@ -1,0 +1,11 @@
+# 1. Set your key correctly (no quotes on Windows CMD)
+echo GROQ_API_KEY=your_key_here > .env
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run
+python main.py
+
+# Note: On Windows CMD, use echo GROQ_API_KEY=your_key without quotes — 
+#the quotes were being written literally into the .env file causing the key to fail.
